@@ -1,0 +1,15 @@
+{
+  "name": "ki-radiergummi",
+  "displayName": "KI Radiergummi",
+  "version": "1.5.1",
+  "description": "KI Radiergummi entfernt Floskeln und bewahrt deinen Schreibstil. Die 39 Prüfpunkte basieren auf „Wikipedia:Anzeichen für KI-generierte Inhalte“.",
+  "author": {
+    "name": "Stromdesigner"
+  },
+  "repository": "https://github.com/Stromdesigner/KI-Radiergummi",
+  "suggestedPrompts": [
+    "Überarbeite meinen letzten Entwurf und behalte meinen Ton bei.",
+    "Formuliere aus meinen Stichpunkten eine kurze, natürliche Nachricht.",
+    "Entferne KI-Floskeln aus meinem Text, ohne den Inhalt zu verändern."
+  ]
+}

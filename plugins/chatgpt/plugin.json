@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Stromdesigner"
+  },
+  "description": "KI Radiergummi entfernt Floskeln und bewahrt deinen Schreibstil. Die 39 Prüfpunkte basieren auf „Wikipedia:Anzeichen für KI-generierte Inhalte“.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "skills"
+        ],
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Überarbeite meinen letzten Entwurf und behalte meinen Ton bei.",
+          "Formuliere aus meinen Stichpunkten eine kurze, natürliche Nachricht."
+        ],
+        "developerName": "Stromdesigner",
+        "displayName": "KI Radiergummi",
+        "longDescription": "KI Radiergummi entfernt Floskeln und bewahrt deinen Schreibstil. Die 39 Prüfpunkte basieren auf „Wikipedia:Anzeichen für KI-generierte Inhalte“.",
+        "shortDescription": "Texte ohne KI-Floskeln"
+      }
+    }
+  },
+  "name": "ki-radiergummi",
+  "version": "1.5.1",
+  "license": "LicenseRef-Stromdesigner-Creator-1.0",
+  "keywords": [
+    "humanizer",
+    "humanizer-deutsch",
+    "german-humanizer",
+    "ai-humanizer",
+    "deutsche-texte",
+    "ki-texte",
+    "ki-floskeln",
+    "texte-umschreiben",
+    "textoptimierung",
+    "schreibassistent",
+    "deutsch",
+    "german",
+    "writing-assistant",
+    "codex",
+    "codex-skill",
+    "chatgpt",
+    "chatgpt-plugin",
+    "agent-skills"
+  ]
+}

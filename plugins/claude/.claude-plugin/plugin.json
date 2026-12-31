@@ -1,0 +1,26 @@
+{
+  "name": "ki-radiergummi",
+  "displayName": "KI Radiergummi",
+  "version": "1.5.1",
+  "description": "KI Radiergummi entfernt Floskeln und bewahrt deinen Schreibstil. Die 39 Prüfpunkte basieren auf „Wikipedia:Anzeichen für KI-generierte Inhalte“.",
+  "author": {
+    "name": "Stromdesigner"
+  },
+  "homepage": "https://github.com/Stromdesigner/KI-Radiergummi#readme",
+  "repository": "https://github.com/Stromdesigner/KI-Radiergummi",
+  "license": "LicenseRef-Stromdesigner-Creator-1.0",
+  "keywords": [
+    "humanizer",
+    "humanizer-deutsch",
+    "german-humanizer",
+    "ai-humanizer",
+    "deutsche-texte",
+    "ki-texte",
+    "ki-floskeln",
+    "texte-umschreiben",
+    "textoptimierung",
+    "schreibassistent",
+    "deutsch",
+    "writing-assistant"
+  ]
+}

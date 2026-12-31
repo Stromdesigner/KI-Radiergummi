@@ -1,0 +1,44 @@
+{
+  "interface": {
+    "capabilities": [
+      "skills"
+    ],
+    "category": "Productivity",
+    "defaultPrompt": [
+      "\u00dcberarbeite meinen letzten Entwurf und behalte meinen Ton bei.",
+      "Formuliere aus meinen Stichpunkten eine kurze, nat\u00fcrliche Nachricht."
+    ],
+    "developerName": "Stromdesigner",
+    "displayName": "KI Radiergummi",
+    "longDescription": "KI Radiergummi entfernt Floskeln und bewahrt deinen Schreibstil. Die 39 Pr\u00fcfpunkte basieren auf \u201eWikipedia:Anzeichen f\u00fcr KI-generierte Inhalte\u201c.",
+    "shortDescription": "Texte ohne KI-Floskeln"
+  },
+  "name": "ki-radiergummi",
+  "version": "1.5.1",
+  "description": "KI Radiergummi entfernt Floskeln und bewahrt deinen Schreibstil. Die 39 Pr\u00fcfpunkte basieren auf \u201eWikipedia:Anzeichen f\u00fcr KI-generierte Inhalte\u201c.",
+  "author": {
+    "name": "Stromdesigner"
+  },
+  "keywords": [
+    "humanizer",
+    "humanizer-deutsch",
+    "german-humanizer",
+    "ai-humanizer",
+    "deutsche-texte",
+    "ki-texte",
+    "ki-floskeln",
+    "texte-umschreiben",
+    "textoptimierung",
+    "schreibassistent",
+    "deutsch",
+    "german",
+    "writing-assistant",
+    "codex",
+    "codex-skill",
+    "chatgpt",
+    "chatgpt-plugin",
+    "agent-skills"
+  ],
+  "license": "LicenseRef-Stromdesigner-Creator-1.0",
+  "skills": "./skills"
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: KI Radiergummi
+  short_description: Texte natürlich formulieren und leere KI-Floskeln entfernen
+policy:
+  allow_implicit_invocation: true
